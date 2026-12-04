@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>At Home Audio</title>
-<meta name="description" content="Free, open-source audio plugins. The best slop money can't buy. Home of Zaag At Home, a free zaag kick synth for Windows, macOS and Linux.">
+<meta name="description" content="Free, open-source audio plugins. The best slop money can't buy. Zaag At Home (zaag kick synth), Distortion At Home and OTT At Home, for Windows, macOS and Linux.">
 <link rel="canonical" href="https://athomeaudio.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#110e14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="At Home Audio">
 <meta property="og:title" content="At Home Audio: the best slop money can't buy">
-<meta property="og:description" content="Free, open-source audio plugins. Zaag At Home: a free zaag kick synth for Windows, macOS and Linux.">
+<meta property="og:description" content="Free, open-source audio plugins: Zaag At Home, Distortion At Home and OTT At Home, for Windows, macOS and Linux.">
 <meta property="og:url" content="https://athomeaudio.com/">
 <meta property="og:image" content="https://athomeaudio.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -118,6 +118,12 @@
   .features span { color: var(--dim); font-size: 15px; line-height: 1.5; }
   .features li:nth-child(3n+1) b { color: var(--pink); } .features li:nth-child(3n+2) b { color: var(--cyan); } .features li:nth-child(3n) b { color: var(--yellow); }
 
+  .product + .product { margin-top: 28px; }
+  .product { scroll-margin-top: 76px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: -16px 0 32px; }
+  .jump a { font: 600 13px/1 var(--mono); padding: 8px 12px; border-radius: 999px; border: 1px solid var(--edge); color: var(--text); }
+  .jump a:hover { border-color: var(--pink); text-decoration: none; }
+
   .get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding-top: 24px; border-top: 1px solid var(--edge); }
   .get .note { color: var(--dim); font-size: 14px; flex-basis: 100%; margin: 4px 0 0; }
 
@@ -172,7 +178,7 @@
       <h1>the best slop<br> <span class="hl">money can't buy</span></h1>
       <p class="lede">plugins made at home by <strong>a human and some guy named claude</strong>. no price, no account, no catch. every line of code is on github.</p>
       <div class="cta">
-        <a class="btn primary" href="#zaag">get zaag at home</a>
+        <a class="btn primary" href="#plugins">get the plugins</a>
         <a class="btn" href="#manifesto">read the manifesto</a>
       </div>
     </div>
@@ -193,7 +199,8 @@ said loser thought "hey that's lame why not just do that but also make it free a
   <section id="plugins">
     <div class="wrap">
       <h2>plugins</h2>
-      <p class="section-sub">one so far. it's a big one.</p>
+      <p class="section-sub">three so far. one makes kicks, the other two make things worse.</p>
+      <nav class="jump" aria-label="Plugins"><a href="#zaag">zaag at home</a><a href="#distortion">distortion at home</a><a href="#ott">ott at home</a></nav>
 
       <article class="product" id="zaag">
         <div class="product-head">
@@ -210,7 +217,7 @@ said loser thought "hey that's lame why not just do that but also make it free a
             <button role="tab" aria-selected="true" data-src="assets/zaag-at-home-eq.webp" data-alt="Zaag At Home's zaag page: main EQ with resonant peaks, waveshaper, envelopes and clipper">zaag page</button>
             <button role="tab" aria-selected="false" data-src="assets/zaag-at-home-osc.webp" data-alt="Zaag At Home's oscillator page: sub, basic and wavetable oscillators with level envelopes">oscillators</button>
           </div>
-          <figure><img id="shot" src="assets/zaag-at-home-eq.webp" width="1280" height="860" alt="Zaag At Home's zaag page: main EQ with resonant peaks, waveshaper, envelopes and clipper"></figure>
+          <figure><img src="assets/zaag-at-home-eq.webp" width="1280" height="860" alt="Zaag At Home's zaag page: main EQ with resonant peaks, waveshaper, envelopes and clipper"></figure>
         </div>
 
         <div class="listen">
@@ -247,6 +254,77 @@ said loser thought "hey that's lame why not just do that but also make it free a
           <p class="note">pick the file for your system on the release page. INSTALL.txt inside tells you where everything goes. mac builds aren't notarized by apple, so there's a one-time terminal step (it's in there).</p>
         </div>
       </article>
+
+      <article class="product" id="distortion">
+        <div class="product-head">
+          <h3>distortion at home</h3>
+          <span class="badge">v1.0.0</span>
+        </div>
+        <p class="desc">eight ways to ruin a signal and one big knob to do it with. overdrive, saturation, soft and hard clip, foldback, sine, bit crush, or draw the curve yourself.</p>
+        <ul class="chips" aria-label="Formats and systems">
+          <li>windows</li><li>macos</li><li>linux</li><li>vst3</li><li>au (mac)</li><li>standalone</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-tabs" role="tablist" aria-label="Distortion At Home screenshots">
+            <button role="tab" aria-selected="true" data-src="assets/distortion-at-home-crank.webp" data-alt="Distortion At Home's crank view: mode list, one big drive knob, the curve, mix and output">crank</button>
+            <button role="tab" aria-selected="false" data-src="assets/distortion-at-home-shape.webp" data-alt="Distortion At Home's shape view in foldback mode: the folded curve with the live signal on it, and every knob">shape</button>
+            <button role="tab" aria-selected="false" data-src="assets/distortion-at-home-draw.webp" data-alt="Distortion At Home's draw mode: a hand-drawn wobbly curve with symmetric, linear, s-curve and flip buttons">draw</button>
+          </div>
+          <figure style="aspect-ratio: 1800 / 1040"><img src="assets/distortion-at-home-crank.webp" width="1800" height="1040" loading="lazy" alt="Distortion At Home's crank view: mode list, one big drive knob, the curve, mix and output"></figure>
+        </div>
+
+        <h4 class="features-title" style="font:600 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin:0 0 14px">what's in it</h4>
+        <ul class="features">
+          <li><b>crank or shape</b><span>one big knob for when you just want it dirtier. every control plus the live curve for when you want to know why.</span></li>
+          <li><b>8 modes</b><span>overdrive, saturation, soft clip, hard clip, foldback, sine, quantize and draw. one shape knob does the mode-specific thing.</span></li>
+          <li><b>draw your own</b><span>click and drag the transfer curve. mirror it, smooth it, flip it. it saves with your preset.</span></li>
+          <li><b>auto gain</b><span>keeps the level about the same however hard you push it, so louder doesn't trick you into thinking it's better.</span></li>
+          <li><b>clean under the dirt</b><span>8x oversampling, and the dry signal is delay-matched so the mix knob never phases.</span></li>
+          <li><b>there may or may not be a horse</b><span>we can neither confirm nor deny.</span></li>
+        </ul>
+
+        <div class="get">
+          <a class="btn primary" href="https://github.com/AtHomeAudio/Distortion-At-Home/releases/latest">download for free</a>
+          <a class="btn" href="https://github.com/AtHomeAudio/Distortion-At-Home">source code</a>
+          <p class="note">pick the file for your system on the release page. INSTALL.txt inside tells you where everything goes. mac builds aren't notarized by apple, so there's a one-time terminal step (it's in there).</p>
+        </div>
+      </article>
+
+      <article class="product" id="ott">
+        <div class="product-head">
+          <h3>ott at home</h3>
+          <span class="badge">v1.0.0</span>
+        </div>
+        <p class="desc">the multiband squash everyone puts on everything, with every knob out in the open. plus a button that stacks up to ten of them, because you were going to do that anyway.</p>
+        <ul class="chips" aria-label="Formats and systems">
+          <li>windows</li><li>macos</li><li>linux</li><li>vst3</li><li>au (mac)</li><li>standalone</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-tabs" role="tablist" aria-label="OTT At Home screenshots">
+            <button role="tab" aria-selected="true" data-src="assets/ott-at-home.webp" data-alt="OTT At Home: three band meters with draggable up and down thresholds, depth, time and the stack buttons">one ott</button>
+            <button role="tab" aria-selected="false" data-src="assets/ott-at-home-ten.webp" data-alt="OTT At Home with ten OTTs stacked. The caption under the stack buttons says: ten. why.">ten otts</button>
+          </div>
+          <figure style="aspect-ratio: 1800 / 1120"><img src="assets/ott-at-home.webp" width="1800" height="1120" loading="lazy" alt="OTT At Home: three band meters with draggable up and down thresholds, depth, time and the stack buttons"></figure>
+        </div>
+
+        <h4 class="features-title" style="font:600 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin:0 0 14px">what's in it</h4>
+        <ul class="features">
+          <li><b>the classic squash</b><span>three bands, pushed down above one threshold and pulled up below another. depth, time, upward, downward, per-band gain.</span></li>
+          <li><b>drag the thresholds</b><span>every band's level going in and coming out, on a meter. grab the lines and move them.</span></li>
+          <li><b>bells &amp; whistles</b><span>solo or bypass any band, move the crossovers, change the ratios.</span></li>
+          <li><b>stack 1-10</b><span>up to ten otts in a row. each one has a soft ceiling so the stack can't run off to infinity.</span></li>
+          <li><b>safety on</b><span>a soft ceiling just under 0 dB on the way out. it lights up when it's working. with ten otts: always.</span></li>
+          <li><b>not affiliated</b><span>with ableton or xfer. "ott" started life as an ableton preset; this is our own from-scratch take.</span></li>
+        </ul>
+
+        <div class="get">
+          <a class="btn primary" href="https://github.com/AtHomeAudio/OTT-At-Home/releases/latest">download for free</a>
+          <a class="btn" href="https://github.com/AtHomeAudio/OTT-At-Home">source code</a>
+          <p class="note">pick the file for your system on the release page. INSTALL.txt inside tells you where everything goes. mac builds aren't notarized by apple, so there's a one-time terminal step (it's in there).</p>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -272,12 +350,14 @@ said loser thought "hey that's lame why not just do that but also make it free a
 </footer>
 
 <script>
-  // screenshot tabs
-  const shot = document.getElementById('shot');
-  document.querySelectorAll('.shot-tabs button').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.shot-tabs button').forEach(o => o.setAttribute('aria-selected', o === b));
-    shot.src = b.dataset.src; shot.alt = b.dataset.alt;
-  }));
+  // screenshot tabs (each product has its own)
+  document.querySelectorAll('.shots').forEach(group => {
+    const img = group.querySelector('figure img'), tabs = group.querySelectorAll('.shot-tabs button');
+    tabs.forEach(b => b.addEventListener('click', () => {
+      tabs.forEach(o => o.setAttribute('aria-selected', o === b));
+      img.src = b.dataset.src; img.alt = b.dataset.alt;
+    }));
+  });
 
   // volume: the previews are mastered very loud, so playback starts quiet. Audio goes through a
   // Web Audio gain node so the slider also works on iOS, which ignores <audio>.volume.
